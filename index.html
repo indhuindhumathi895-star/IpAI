@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IP AI</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: white;
+}
+header {
+  padding: 22px;
+  background: #151d35;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { font-size: 27px; font-weight: bold; color: #8c9eff; }
+main { padding: 22px; max-width: 950px; margin: auto; }
+.hero { text-align: center; padding: 35px 10px; }
+.hero h1 { font-size: 34px; }
+.hero p { color: #b7c2df; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+  gap: 15px;
+}
+.card {
+  background: #192440;
+  border: 1px solid #344365;
+  padding: 22px 12px;
+  border-radius: 16px;
+  text-align: center;
+  cursor: pointer;
+}
+.card:hover { background: #29395f; }
+.emoji { font-size: 38px; }
+.card h3 { margin-bottom: 8px; }
+.card p { font-size: 13px; color: #bdc9e3; }
+#result {
+  margin-top: 22px;
+  background: #192440;
+  padding: 20px;
+  border-radius: 15px;
+  display: none;
+}
+button {
+  background: #637bff;
+  color: white;
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 9px;
+}
+footer { text-align:center; padding:30px; color:#9aa8c8; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">✦ IP AI</div>
+  <div>AI SUPER APP</div>
+</header>
+
+<main>
+<section class="hero">
+  <h1>Welcome to IP AI</h1>
+  <p>Your All-in-One Artificial Intelligence Platform</p>
+  <p>Chat • Photo • Video • Voice • AI Tools</p>
+</section>
+
+<div class="grid">
+  <div class="card" onclick="openAI('AI Chat')">
+    <div class="emoji">💬</div>
+    <h3>AI Chat</h3>
+    <p>Smart AI Assistant</p>
+  </div>
+  <div class="card" onclick="openAI('AI Photo')">
+    <div class="emoji">🎨</div>
+    <h3>AI Photo</h3>
+    <p>Photo Editing</p>
+  </div>
+  <div class="card" onclick="openAI('AI Video')">
+    <div class="emoji">🎬</div>
+    <h3>AI Video</h3>
+    <p>Video Creator</p>
+  </div>
+  <div class="card" onclick="openAI('AI Voice')">
+    <div class="emoji">🎤</div>
+    <h3>AI Voice</h3>
+    <p>Voice Assistant</p>
+  </div>
+  <div class="card" onclick="openAI('AI Tools')">
+    <div class="emoji">⚡</div>
+    <h3>AI Tools</h3>
+    <p>Smart Utilities</p>
+  </div>
+</div>
+
+<div id="result">
+  <h2 id="heading"></h2>
+  <p>This AI feature is coming soon!</p>
+  <button onclick="document.getElementById('result').style.display='none'">
+    Close
+  </button>
+</div>
+</main>
+
+<footer>© 2026 IP AI | All Rights Reserved</footer>
+
+<script>
+function openAI(name) {
+  document.getElementById('heading').innerText = name;
+  document.getElementById('result').style.display = 'block';
+}
+</script>
+</body>
+</html>
